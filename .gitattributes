@@ -1,0 +1,9 @@
+# Text files keep LF line endings everywhere
+* text=auto eol=lf
+
+# Extracted BIOS resources: never convert
+*.chr binary
+*.pal binary
+*.bin binary
+*.png binary
+*.pdf binary
